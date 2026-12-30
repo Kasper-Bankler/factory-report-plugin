@@ -1,0 +1,5 @@
+deviation_id,timestamp,description
+D001,2026-06-02T09:02:00Z,High-pressure alarm sounded at the transfer header. Operator acknowledged the alarm.
+D002,2026-06-04T13:06:00Z,High-temperature alarm appeared on the jacket controller.
+D003,2026-06-05T10:19:00Z,Carton label misaligned at the packing station. Operator set the carton aside.
+D004,2026-06-06T11:11:00Z,Condensate observed beneath the inspection hatch during a walk-through.
